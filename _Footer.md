@@ -1,0 +1,1 @@
+[Repository](https://github.com/BeestoXd/UltimateVirtualSpawner) · [Releases](https://github.com/BeestoXd/UltimateVirtualSpawner/releases) · [Issues](https://github.com/BeestoXd/UltimateVirtualSpawner/issues) · [Discord](https://dsc.gg/hellstarr) · MIT License
